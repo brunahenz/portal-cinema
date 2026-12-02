@@ -1,115 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CineMundo - Contato</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/contato.css">
-</head>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/contato.css" />
+  </head>
 
-<body>
-
+  <body>
     <header>
-        <div class="container cabecalho">
-            <a href="index.html" class="logo">CineMundo</a>
+      <div class="container cabecalho">
+        <a href="index.html" class="logo">CineMundo</a>
 
-            <nav>
-                <ul>
-                    <li><a href="index.html">Início</a></li>
-                    <li><a href="filmes.html">Filmes</a></li>
-                    <li><a href="noticias.html">Notícias</a></li>
-                    <li><a href="contato.html">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="filmes.html">Filmes</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-<main class="container-contato">
-  <!-- Cabeçalho da página -->
-  <header class="topo-contato">
-    <span class="subtitulo-destaque">FALE CONOSCO</span>
-    <h1>Entre em contato</h1>
-    <p>Envie uma mensagem para o CineMundo. Estamos prontos para ajudar!</p>
-  </header>
+    <main class="container-contato">
+      <!-- Cabeçalho da página -->
+      <header class="topo-contato">
+        <span class="subtitulo-destaque">FALE CONOSCO</span>
+        <h1>Entre em contato</h1>
+        <p>Envie uma mensagem para o CineMundo. Estamos prontos para ajudar!</p>
+      </header>
 
-  <div class="grid-contato">
-    <!-- Lado Esquerdo: Informações -->
-    <section class="card-info">
-      <span class="subtitulo-destaque">CINEMUNDO</span>
-      <h2>Tem alguma sugestão?</h2>
-      <p class="descricao-info">
-        Você pode enviar sugestões de filmes, notícias ou conteúdos que gostaria de encontrar no portal.
-      </p>
+      <div class="grid-contato">
+        <!-- Lado Esquerdo: Informações -->
+        <section class="card-info">
+          <span class="subtitulo-destaque">CINEMUNDO</span>
+          <h2>Tem alguma sugestão?</h2>
+          <p class="descricao-info">
+            Você pode enviar sugestões de filmes, notícias ou conteúdos que
+            gostaria de encontrar no portal.
+          </p>
 
-      <div class="lista-detalhes">
-        <div class="item-detalhe">
-          <span class="icone-destaque">📧</span>
-          <div>
-            <strong>E-mail</strong>
-            <p>contato@cinemundo.com</p>
+          <div class="lista-detalhes">
+            <div class="item-detalhe">
+              <span class="icone-destaque">📧</span>
+              <div>
+                <strong>E-mail</strong>
+                <p>contato@cinemundo.com</p>
+              </div>
+            </div>
+
+            <div class="item-detalhe">
+              <span class="icone-destaque">⏰</span>
+              <div>
+                <strong>Horário de Atendimento</strong>
+                <p>Segunda a Sexta, das 09h às 18h</p>
+              </div>
+            </div>
+
+            <div class="item-detalhe">
+              <span class="icone-destaque">📍</span>
+              <div>
+                <strong>Atendimento Presencial</strong>
+                <p>Av. das Estrelas, 500 — CineMundo Plaza</p>
+              </div>
+            </div>
           </div>
-        </div>
+        </section>
 
-        <div class="item-detalhe">
-          <span class="icone-destaque">⏰</span>
-          <div>
-            <strong>Horário de Atendimento</strong>
-            <p>Segunda a Sexta, das 09h às 18h</p>
-          </div>
-        </div>
+        <!-- Lado Direito: Formulário -->
+        <section class="card-form">
+          <form class="form-contato" id="form-contato" novalidate>
+            <div class="grupo-input">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" placeholder="Digite seu nome" />
+              <small class="erro" id="erro-nome"></small>
+            </div>
 
-        <div class="item-detalhe">
-          <span class="icone-destaque">📍</span>
-          <div>
-            <strong>Atendimento Presencial</strong>
-            <p>Av. das Estrelas, 500 — CineMundo Plaza</p>
-          </div>
-        </div>
+            <div class="grupo-input">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" placeholder="Digite seu e-mail" />
+              <small class="erro" id="erro-email"></small>
+            </div>
+
+            <div class="grupo-input">
+              <label for="assunto">Assunto</label>
+              <input type="text" id="assunto" placeholder="Digite o assunto" />
+            </div>
+
+            <div class="grupo-input">
+              <label for="mensagem">Mensagem</label>
+              <textarea
+                id="mensagem"
+                rows="4"
+                placeholder="Digite sua mensagem"
+              ></textarea>
+              <small class="erro" id="erro-mensagem"></small>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Resposta</button>
+            <div
+              id="mensagem-sucesso"
+              class="mensagem-sucesso"
+              aria-live="polite"
+            ></div>
+          </form>
+        </section>
       </div>
-    </section>
-
-    <!-- Lado Direito: Formulário -->
-    <section class="card-form">
-      <form class="form-contato">
-        <div class="grupo-input">
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" placeholder="Digite seu nome" required>
-        </div>
-
-        <div class="grupo-input">
-          <label for="email">E-mail</label>
-          <input type="email" id="email" placeholder="Digite seu e-mail" required>
-        </div>
-
-        <div class="grupo-input">
-          <label for="assunto">Assunto</label>
-          <input type="text" id="assunto" placeholder="Digite o assunto" required>
-        </div>
-
-        <div class="grupo-input">
-          <label for="mensagem">Mensagem</label>
-          <textarea id="mensagem" rows="4" placeholder="Digite sua mensagem" required></textarea>
-        </div>
-      </form>
-      <button type="button" class="btn-enviar"
-                                    onclick="this.nextElementSibling.style.display='block'">Enviar Resposta</button>
-                            <div class="mensagem-sucesso"
-                                style="display: none; margin-top: 10px; color: #34d399; font-weight: 600;">
-                                🎉 Resposta enviada com sucesso!
-                            </div>
-    </section>
-  </div>
-</main>
+    </main>
 
     <footer>
-        <div class="container rodape">
-            <p>© 2026 CineMundo</p>
-            <p>Portal desenvolvido para fins acadêmicos.</p>
-        </div>
+      <div class="container rodape">
+        <p>© 2026 CineMundo</p>
+        <p>Portal desenvolvido para fins acadêmicos.</p>
+      </div>
     </footer>
-
-</body>
+    <script src="js/validacao.js"></script>
+    <script src="js/eventos.js"></script>
+  </body>
 </html>

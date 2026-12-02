@@ -88,3 +88,22 @@
   color: #6b7280;
   font-size: 0.8rem;
 }
+/* VALIDAÇÃO DO FORMULÁRIO */
+.erro {
+    display: block;
+    color: #ef4444;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.mensagem-sucesso {
+    display: block;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #065f46;
+    color: #ffffff;
+    border: 1px solid #10b981;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}

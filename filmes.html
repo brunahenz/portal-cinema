@@ -32,6 +32,20 @@
             <p>Escolha o filme, selecione as suas cadeiras e garanta o seu bilhete online.</p>
         </section>
 
+        <!-- Pesquisa de filmes -->
+        <section class="area-pesquisa">
+         <h2>Encontre seu filme</h2>
+
+        <input
+        type="text"
+        id="busca"
+        placeholder="Digite o nome ou gênero do filme..."
+        aria-label="Pesquisar filmes"
+    >
+
+    <p id="mensagem-resultados" aria-live="polite"></p>
+</section>
+
         <!-- Lista de Filmes com Cadeiras e Pagamento -->
         <section class="lista-programacao">
 
@@ -168,7 +182,7 @@
                                 <input type="email" placeholder="E-mail para envio" required>
                                 <input type="text" placeholder="Número do Cartão" required>
                             </form>
-                             <button type="button" class="btn-enviar"
+                             <button type="button" class="btn-comprar"
                                     onclick="this.nextElementSibling.style.display='block'">Confirmar Pagamento</button>
                             <div class="mensagem-sucesso"
                                 style="display: none; margin-top: 10px; color: #34d399; font-weight: 600;">
@@ -184,7 +198,14 @@
         </section>
 
     </main>
-
+    <footer>
+        <div class="container rodape">
+            <p>© 2026 CineMundo</p>
+            <p>Portal desenvolvido para fins acadêmicos.</p>
+        </div>
+    </footer>
+<script src="js/filtro.js"></script>
+<script src="js/eventos.js"></script>
 </body>
 
 </html>

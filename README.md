@@ -2,21 +2,19 @@
 
 ## Sobre o projeto
 
-O **CineMundo** é um portal de cinema desenvolvido como projeto individual para a disciplina de desenvolvimento web.
+O **CineMundo** é um portal de cinema desenvolvido como projeto individual para a disciplina de Desenvolvimento Web.
 
-A proposta do projeto é criar um espaço simples e organizado para reunir informações relacionadas ao cinema, apresentando filmes, notícias e informações sobre o próprio portal.
+A proposta é criar um espaço simples e organizado para reunir informações relacionadas ao cinema, apresentando filmes, notícias e informações sobre o próprio portal.
 
-A **Versão 1** foi desenvolvida utilizando somente **HTML e CSS**, com foco na estrutura das páginas, organização do conteúdo, identidade visual, navegação e responsividade.
+O projeto utiliza **HTML, CSS e JavaScript**, aplicando conceitos de estrutura semântica, organização de conteúdo, identidade visual, responsividade e interatividade.
 
 ---
 
 ## Tema e justificativa
 
-O tema escolhido para o projeto foi **cinema**, por ser um assunto amplo e que permite trabalhar diferentes tipos de conteúdo em um mesmo portal, como filmes, notícias e informações relacionadas ao universo cinematográfico.
+O tema escolhido foi **cinema**, por ser um assunto amplo que permite trabalhar diferentes tipos de conteúdo em um mesmo portal, como filmes, notícias e informações relacionadas ao universo cinematográfico.
 
-A escolha também possibilita desenvolver uma interface visual que utilize imagens, cards, destaques e diferentes seções, permitindo aplicar conceitos de HTML semântico, CSS, Flexbox e responsividade.
-
-O objetivo é criar uma experiência simples para que o usuário consiga navegar pelo portal e encontrar diferentes conteúdos relacionados ao cinema.
+A escolha também possibilita desenvolver uma interface visual com imagens, cards, destaques e diferentes seções, permitindo aplicar conceitos de HTML semântico, CSS, Flexbox e JavaScript.
 
 ---
 
@@ -24,12 +22,10 @@ O objetivo é criar uma experiência simples para que o usuário consiga navegar
 
 O CineMundo é destinado principalmente a:
 
-* pessoas interessadas em cinema;
-* estudantes e jovens que gostam de filmes;
-* pessoas que procuram informações sobre lançamentos;
-* usuários que desejam conhecer diferentes filmes e notícias do cinema.
-
-O portal foi pensado para ser simples de utilizar, com navegação direta e conteúdo organizado em diferentes páginas.
+- Pessoas interessadas em cinema;
+- Estudantes e jovens que gostam de filmes;
+- Pessoas que procuram informações sobre filmes;
+- Usuários que desejam conhecer diferentes notícias do cinema.
 
 ---
 
@@ -37,19 +33,19 @@ O portal foi pensado para ser simples de utilizar, com navegação direta e cont
 
 ### Objetivo geral
 
-Desenvolver um portal web sobre cinema utilizando HTML e CSS, aplicando conceitos de estrutura semântica, organização de conteúdo, identidade visual, Flexbox e responsividade.
+Desenvolver um portal web sobre cinema utilizando HTML, CSS e JavaScript, aplicando conceitos de estrutura semântica, organização de conteúdo, identidade visual, responsividade e manipulação do DOM.
 
 ### Objetivos específicos
 
-* Criar uma estrutura de navegação entre diferentes páginas;
-* Apresentar filmes de forma organizada;
-* Criar uma seção de notícias sobre cinema;
-* Desenvolver uma página de contato;
-* Utilizar HTML semântico;
-* Aplicar CSS para criar uma identidade visual consistente;
-* Utilizar Flexbox na construção dos layouts;
-* Adaptar o portal para diferentes tamanhos de tela;
-* Planejar funcionalidades futuras para uma segunda versão utilizando JavaScript.
+- Criar uma estrutura de navegação entre diferentes páginas;
+- Apresentar filmes de forma organizada;
+- Criar uma seção de notícias sobre cinema;
+- Desenvolver uma página de contato;
+- Utilizar HTML semântico;
+- Aplicar CSS para criar uma identidade visual consistente;
+- Utilizar Flexbox na construção dos layouts;
+- Adaptar o portal para diferentes tamanhos de tela;
+- Implementar funcionalidades interativas com JavaScript.
 
 ---
 
@@ -61,99 +57,44 @@ O portal possui quatro páginas principais:
 CineMundo
 │
 ├── Início (index.html)
-│   ├── Destaque
-│   ├── Filmes em destaque
-│   └── Sobre o CineMundo
-│
 ├── Filmes (filmes.html)
-│   └── Lista de filmes
-│
 ├── Notícias (noticias.html)
-│   └── Notícias sobre cinema
-│
 └── Contato (contato.html)
-    └── Formulário de contato
 ```
 
 ### Página inicial
 
 **Arquivo:** `index.html`
 
-Apresenta o portal e funciona como ponto de entrada para o usuário. Possui uma área de destaque, filmes em destaque e uma breve apresentação do CineMundo.
+Apresenta o portal e funciona como ponto de entrada para o usuário.
 
 ### Página de filmes
 
 **Arquivo:** `filmes.html`
 
-Apresenta filmes organizados em cards, contendo imagem, título, ano e duração.
+Apresenta filmes organizados em cards, contendo informações e imagens.
 
 ### Página de notícias
 
 **Arquivo:** `noticias.html`
 
-Apresenta notícias relacionadas ao cinema, organizadas em artigos com imagem, título, conteúdo e data.
+Apresenta notícias relacionadas ao cinema, organizadas em artigos.
 
 ### Página de contato
 
 **Arquivo:** `contato.html`
 
-Apresenta informações de contato e um formulário visual para que o usuário possa preencher nome, e-mail, assunto e mensagem.
-
-> Na Versão 1, o formulário possui apenas a interface visual. O envio e o processamento dos dados serão planejados para a Versão 2.
-
----
-
-# Wireframe / protótipo
-
-O projeto foi planejado considerando uma estrutura simples e consistente entre as páginas.
-
-## Estrutura geral
-
-```text
-┌──────────────────────────────────────────────┐
-│                  CINEMUNDO                   │
-│  Início   Filmes   Notícias   Contato        │
-├──────────────────────────────────────────────┤
-│                                              │
-│              ÁREA DE DESTAQUE               │
-│                                              │
-│       O mundo do cinema em um só lugar      │
-│                                              │
-│              [ Explorar filmes ]             │
-│                                              │
-├──────────────────────────────────────────────┤
-│              FILMES EM DESTAQUE             │
-│                                              │
-│    ┌────────┐   ┌────────┐   ┌────────┐    │
-│    │ Imagem │   │ Imagem │   │ Imagem │    │
-│    │        │   │        │   │        │    │
-│    ├────────┤   ├────────┤   ├────────┤    │
-│    │ Título │   │ Título │   │ Título │    │
-│    │ Texto  │   │ Texto  │   │ Texto  │    │
-│    └────────┘   └────────┘   └────────┘    │
-│                                              │
-├──────────────────────────────────────────────┤
-│                 SOBRE O SITE                 │
-│                                              │
-│              Texto explicativo               │
-│                                              │
-├──────────────────────────────────────────────┤
-│                    RODAPÉ                    │
-└──────────────────────────────────────────────┘
-```
-
-As demais páginas seguem a mesma identidade visual, utilizando cabeçalho, navegação, conteúdo principal e rodapé.
+Apresenta informações de contato e um formulário para preenchimento de nome, e-mail, assunto e mensagem.
 
 ---
 
 # Tecnologias utilizadas
 
-A Versão 1 utiliza somente:
+O projeto utiliza:
 
-* **HTML**
-* **CSS3**
-
-Não foi utilizado JavaScript na implementação da Versão 1.
+- **HTML5:** estruturação e organização do conteúdo;
+- **CSS3:** estilização, identidade visual e responsividade;
+- **JavaScript:** interatividade, manipulação do DOM, eventos e validação de formulários.
 
 ---
 
@@ -163,38 +104,34 @@ O projeto utiliza elementos semânticos do HTML5 para organizar o conteúdo e me
 
 Entre os elementos utilizados estão:
 
-* `<header>`
-* `<nav>`
-* `<main>`
-* `<section>`
-* `<article>`
-* `<footer>`
-
-A utilização desses elementos permite separar melhor as diferentes partes do conteúdo e torna a estrutura das páginas mais organizada.
+- `<header>`
+- `<nav>`
+- `<main>`
+- `<section>`
+- `<article>`
+- `<footer>`
 
 ---
 
 # Identidade visual
 
-O CineMundo utiliza uma identidade visual baseada em uma temática cinematográfica, com fundo escuro e uma cor de destaque em tons de amarelo/dourado.
+O CineMundo utiliza uma identidade visual baseada em uma temática cinematográfica, com fundo escuro e cores de destaque em tons de amarelo e dourado.
 
 A identidade visual é mantida nas diferentes páginas por meio de:
 
-* mesma paleta de cores;
-* mesma tipografia;
-* cabeçalho padronizado;
-* menu de navegação consistente;
-* cards com o mesmo estilo;
-* botões padronizados;
-* rodapé compartilhado.
-
-Os estilos foram organizados em arquivos CSS separados para facilitar a manutenção do projeto.
+- Mesma paleta de cores;
+- Mesma tipografia;
+- Cabeçalho padronizado;
+- Menu de navegação consistente;
+- Cards com o mesmo estilo;
+- Botões padronizados;
+- Rodapé compartilhado.
 
 ---
 
 # Organização dos arquivos
 
-
+```text
 portal-cinema/
 │
 ├── index.html
@@ -210,46 +147,38 @@ portal-cinema/
 │   ├── noticias.css
 │   └── contato.css
 │
+├── js/
+│   ├── eventos.js
+│   ├── filtro.js
+│   └── validacao.js
+│
 ├── img/
-│   ├── destaque.jpg
-│   ├── filme1.webp
-│   ├── filme2.webp
-│   ├── filme3.webp
-│   └── filme4.webp
 │
 └── README.md
-
+```
 
 ### Organização dos arquivos CSS
 
-O projeto possui um CSS global e um CSS específico para cada página.
+- `reset.css` — reseta estilos padrão do navegador.
+- `global.css` — contém estilos compartilhados entre as páginas.
+- `home.css` — estilos específicos da página inicial.
+- `filmes.css` — estilos específicos da página de filmes.
+- `noticias.css` — estilos específicos da página de notícias.
+- `contato.css` — estilos específicos da página de contato.
 
-* `reset.css` — reseta estilos padrão do navegador.
-* `global.css` — contém estilos compartilhados entre as páginas.
-* `home.css` — estilos específicos da página inicial.
-* `filmes.css` — estilos específicos da página de filmes.
-* `noticias.css` — estilos específicos da página de notícias.
-* `contato.css` — estilos específicos da página de contato.
+### Organização dos arquivos JavaScript
 
-Essa organização permite manter os estilos separados de acordo com a função de cada página.
+- `eventos.js` — controla a alteração entre os temas claro e escuro.
+- `filtro.js` — realiza a pesquisa e filtragem dos filmes.
+- `validacao.js` — valida os dados preenchidos no formulário de contato.
+
+Os arquivos JavaScript são externos e vinculados às páginas HTML correspondentes.
 
 ---
 
 # Layout e Flexbox
 
-O projeto utiliza **Flexbox** para construir e organizar diferentes partes da interface.
-
-Entre os elementos que utilizam Flexbox estão:
-
-* cabeçalho;
-* menu de navegação;
-* cards de filmes;
-* área de notícias;
-* seção de contato;
-* rodapé;
-* organização de conteúdos em diferentes tamanhos de tela.
-
-O uso de Flexbox permite que os elementos se reorganizem de acordo com o espaço disponível.
+O projeto utiliza **Flexbox** para construir e organizar diferentes partes da interface, como cabeçalho, menu de navegação, cards, notícias, seção de contato e rodapé.
 
 ---
 
@@ -257,23 +186,16 @@ O uso de Flexbox permite que os elementos se reorganizem de acordo com o espaço
 
 O CineMundo foi desenvolvido pensando em diferentes tamanhos de tela.
 
-Foram utilizadas media queries no CSS para adaptar o layout principalmente para:
+Foram utilizadas media queries no CSS para adaptar o layout para computadores, tablets e smartphones.
 
-* computadores;
-* tablets;
-* smartphones.
+Entre as adaptações estão:
 
-Em telas menores, os elementos são reorganizados para facilitar a leitura e a navegação.
-
-Entre as adaptações realizadas estão:
-
-* reorganização do cabeçalho;
-* quebra do menu de navegação;
-* alteração da disposição dos cards;
-* reorganização das notícias;
-* ajuste dos tamanhos das imagens;
-* redução dos tamanhos de títulos;
-* adaptação do formulário de contato.
+- Reorganização do cabeçalho;
+- Ajustes no menu de navegação;
+- Alteração da disposição dos cards;
+- Reorganização das notícias;
+- Ajuste dos tamanhos das imagens;
+- Adaptação do formulário de contato.
 
 ---
 
@@ -281,31 +203,114 @@ Entre as adaptações realizadas estão:
 
 As páginas possuem um menu de navegação que permite acessar as diferentes áreas do portal.
 
-```text
-Início → index.html
-Filmes → filmes.html
-Notícias → noticias.html
-Contato → contato.html
-```
+- Início → `index.html`
+- Filmes → `filmes.html`
+- Notícias → `noticias.html`
+- Contato → `contato.html`
 
-A navegação é realizada por links HTML, sem utilização de JavaScript.
+---
+
+# Funcionalidades com JavaScript
+
+Nesta etapa, foram implementadas três funcionalidades utilizando JavaScript, com manipulação do DOM e tratamento de eventos.
+
+## 1. Alteração de tema
+
+**Arquivo JavaScript:** `js/eventos.js`
+
+**Páginas:** Todas as páginas do portal.
+
+Foi desenvolvido um botão que permite alternar entre o tema claro e o tema escuro.
+
+O JavaScript utiliza:
+
+- `document.createElement()` para criar o botão;
+- `appendChild()` para adicionar o botão à página;
+- `addEventListener()` para detectar o clique;
+- `classList.toggle()` para alternar a classe do tema;
+- `localStorage` para salvar a preferência do usuário.
+
+Dessa forma, a escolha do tema permanece salva mesmo quando a página é atualizada.
+
+**Como testar:** clicar no botão de tema localizado no canto inferior da página e verificar a alteração visual.
+
+## 2. Pesquisa de filmes
+
+**Arquivo JavaScript:** `js/filtro.js`
+
+**Página:** `filmes.html`.
+
+Foi implementado um campo de pesquisa que permite procurar filmes pelo nome ou por informações presentes nos cards.
+
+O filtro funciona enquanto o usuário digita, sem precisar atualizar a página.
+
+O JavaScript utiliza:
+
+- `querySelector()` e `querySelectorAll()` para selecionar os elementos;
+- `addEventListener("input")` para detectar a digitação;
+- `toLowerCase()` para ignorar diferenças entre letras maiúsculas e minúsculas;
+- `includes()` para verificar se o conteúdo corresponde à pesquisa;
+- A propriedade `hidden` para ocultar os filmes que não correspondem ao termo pesquisado.
+
+Também foi adicionada uma mensagem para informar quando nenhum filme é encontrado.
+
+**Como testar:** acessar a página de filmes, digitar parte do nome de um filme e verificar os resultados. Também é possível pesquisar um termo que não existe para testar a mensagem de nenhum resultado.
+
+## 3. Validação do formulário de contato
+
+**Arquivo JavaScript:** `js/validacao.js`
+
+**Página:** `contato.html`.
+
+Foi implementada uma validação para verificar os dados preenchidos pelo usuário antes de apresentar a confirmação.
+
+O JavaScript verifica:
+
+- Se o nome possui pelo menos três caracteres;
+- Se o e-mail possui um formato válido;
+- Se a mensagem foi preenchida.
+
+Quando algum campo está incorreto, uma mensagem de erro aparece próximo ao respectivo campo.
+
+Quando todos os dados estão corretos, o formulário apresenta uma mensagem de sucesso e limpa os campos preenchidos.
+
+O JavaScript utiliza:
+
+- `addEventListener("submit")` para detectar o envio;
+- `preventDefault()` para impedir o envio padrão do formulário;
+- `trim()` para remover espaços desnecessários;
+- Expressão regular para verificar o formato do e-mail;
+- `textContent` para apresentar mensagens;
+- `reset()` para limpar o formulário após a validação.
+
+**Como testar:** acessar a página de contato, tentar enviar os campos vazios ou com informações inválidas e verificar os avisos. Depois, preencher os dados corretamente e verificar a mensagem de confirmação.
+
+---
+
+# Dificuldades e soluções
+
+Durante a implementação das funcionalidades JavaScript, algumas dificuldades foram encontradas:
+
+- **Integração dos arquivos JavaScript:** foi necessário organizar os arquivos em uma pasta própria e vinculá-los às páginas HTML.
+- **Alteração de tema:** foi utilizada a manipulação de classes CSS e o `localStorage` para manter a preferência do usuário.
+- **Pesquisa de filmes:** foi necessário selecionar os cards e comparar seus conteúdos com o texto digitado.
+- **Validação do formulário:** foi necessário identificar os campos, tratar o evento de envio e apresentar mensagens de erro e confirmação.
+- **Integração com CSS:** foram realizados ajustes nos estilos para garantir que as mensagens e os elementos interativos fossem exibidos corretamente.
 
 ---
 
 # Conteúdo do portal
 
-O CineMundo possui conteúdos relacionados diretamente ao tema escolhido.
-
 ### Filmes
 
 A página de filmes apresenta:
 
-* Uma Grande Jornada;
-* Além do Universo;
-* Novos Caminhos;
-* Um Dia Inesperado.
+- Uma Grande Jornada;
+- Além do Universo;
+- Novos Caminhos;
+- Um Dia Inesperado.
 
-Cada filme possui informações como título, ano e duração.
+Cada filme possui informações e apresentação visual em cards.
 
 ### Notícias
 
@@ -315,132 +320,27 @@ A página de notícias apresenta conteúdos relacionados ao universo do cinema, 
 
 A página de contato possui um formulário com campos para:
 
-* nome;
-* e-mail;
-* assunto;
-* mensagem.
-
----
-## Evolução do Projeto e Atualizações da Versão 1.1
-
-Durante o desenvolvimento e refinamento do portal, diversas melhorias visuais e funcionais foram implementadas para elevar o nível da interface mantendo o foco em **HTML e CSS puro**.
-
-### 1. Modernização do Design e Paleta de Cores
-- **Tema Dark Consistente:** Padronização da paleta de cores escuras em tons de cinza/chumbo com contraste em amarelo/dourado (`#f59e0b` / `#fbbf24`), criando uma atmosfera cinematográfica.
-- **Card Containers:** Adição de blocos com fundo contrastante (`#1f2937` / `#111827`) e bordas suaves para criar profundidade visual e hierarquia entre o conteúdo e o fundo das páginas.
-- **Microinterações CSS:** Implementação de efeitos de *hover* e transições suaves (`transition: transform, border-color`) nos botões, cards de filmes, cards de notícias e campos de formulário.
-
-### 2. Aprimoramento da Página de Filmes (`filmes.html`)
-- **Precificação dos Ingressos:** Adição dos valores dos bilhetes nos cards dos filmes para maior realismo do portal de cinema.
-- **Simulação de Pagamento Sem JavaScript:**
-  - Implementação de formulários de compra individuais para cada filme.
-  - Feedback imediato de *"Pagamento Aprovado"* diretamente na interface abaixo do formulário utilizando CSS puro / interações nativas sem recarregar a página de forma inconsistente.
-- **Padronização de Botões:** Criação das classes `.btn-comprar` e `.btn-voltar` com padding ajustado, tipografia destacada e animações de clique.
-
-### 3. Reformulação da Página de Notícias (`noticias.html`)
-- **Destaque Principal:** Criação de um card de notícia de grande impacto visual (`.card-noticia-principal`) com selos/tags de categoria (ex: *🏆 Oscar 2026*, *🔥 Bilheteria*).
-- **Grelha de Notícias (Grid Layout):** Organização das matérias secundárias em um layout flexível e responsivo, contendo resumos das matérias, datas de publicação e tags temáticas.
-
-### 4. Reestruturação da Página de Contato (`contato.html`)
-- **Layout em Duas Colunas:** Divisão equilibrada entre as informações de atendimento (esquerda) e o formulário de mensagem (direita).
-- **Detalhamento de Canais:** Inclusão de ícones visuais e informações completas sobre e-mail de suporte, horários de funcionamento e endereço presencial.
-- **Seção de Perguntas Frequentes (FAQ):** Implementação de sanfonas de dúvidas frequentes utilizando a tag semântica do HTML5 `<details>` e `<summary>`, totalmente interativa sem a necessidade de scripts.
-
----
-
-# Versão 2 — Funcionalidades planejadas
-
-A Versão 2 será utilizada para adicionar funcionalidades com **JavaScript**.
-
-Essas funcionalidades serão apenas planejadas nesta etapa e **não fazem parte da implementação da Versão 1**.
-
-## 1. Pesquisa de filmes
-
-Adicionar um campo de pesquisa para permitir que o usuário procure filmes pelo nome.
-
-Exemplo:
-
-```text
-Pesquisar filme: [________________] [Pesquisar]
-```
-
-O JavaScript poderá verificar o texto digitado e mostrar somente os filmes correspondentes.
-
----
-
-## 2. Filtro de filmes
-
-Adicionar filtros para facilitar a busca de filmes.
-
-Possíveis filtros:
-
-* gênero;
-* ano;
-* duração.
-
-O usuário poderá selecionar um filtro e visualizar apenas os filmes correspondentes.
-
----
-
-## 3. Sistema de favoritos
-
-Adicionar uma opção para o usuário marcar filmes como favoritos.
-
-O JavaScript poderá armazenar os filmes selecionados no navegador utilizando `localStorage`.
-
----
-
-## 4. Validação do formulário
-
-Implementar validação no formulário de contato.
-
-O JavaScript poderá verificar:
-
-* preenchimento dos campos obrigatórios;
-* formato do e-mail;
-* tamanho da mensagem.
-
-Também poderá apresentar mensagens informando ao usuário se algum campo precisa ser corrigido.
-
----
-
-## 5. Interações nos cards
-
-Adicionar interações aos cards de filmes, permitindo que o usuário clique em um filme para visualizar mais informações.
-
----
-
-# Limitações da Versão 1
-
-A Versão 1 possui somente a estrutura e a interface visual do portal.
-
-Por isso:
-
-* o formulário de contato não envia mensagens;
-* a pesquisa de filmes ainda não está implementada;
-* os filtros ainda não funcionam;
-* o sistema de favoritos ainda não existe;
-* os cards não possuem interação dinâmica;
-* não há armazenamento de informações no navegador.
-
-Essas funcionalidades estão planejadas para a Versão 2.
+- Nome;
+- E-mail;
+- Assunto;
+- Mensagem.
 
 ---
 
 # Publicação
 
-O projeto será publicado utilizando **GitHub Pages**, permitindo acessar o CineMundo diretamente pelo navegador.
+O projeto será disponibilizado pelo **GitHub Pages**, permitindo acessar o CineMundo diretamente pelo navegador.
 
 Link do projeto:
 
-**https://brunahenz.github.io/portal-cinema/**
+https://brunahenz.github.io/portal-cinema/
 
 ---
 
 # Conclusão
 
-O CineMundo foi desenvolvido como uma primeira versão de um portal de cinema, aplicando conceitos de HTML e CSS.
+O CineMundo foi desenvolvido como um portal de cinema utilizando HTML, CSS e JavaScript.
 
-A versão atual apresenta estrutura semântica, navegação entre páginas, identidade visual consistente, uso de Flexbox, conteúdo contextualizado e responsividade.
+Além da estrutura semântica, navegação entre páginas, identidade visual consistente e responsividade, o projeto passou a contar com funcionalidades interativas.
 
-As funcionalidades que dependem de JavaScript foram mantidas como planejamento para a Versão 2, conforme os requisitos do projeto.
+A implementação do JavaScript permitiu adicionar alteração de tema, pesquisa de filmes e validação do formulário de contato, tornando o portal mais dinâmico e melhorando a experiência do usuário.

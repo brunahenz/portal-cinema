@@ -457,3 +457,34 @@
   background-color: #fbbf24;
   transform: translateY(-1px);
 }
+/* PESQUISA DE FILMES */
+
+.area-pesquisa {
+    text-align: center;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.area-pesquisa input {
+    width: 80%;
+    max-width: 500px;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #888;
+    font-size: 16px;
+}
+
+.area-pesquisa input:focus {
+    outline: 2px solid #e8b84b;
+    outline-offset: 2px;
+}
+
+#mensagem-resultados {
+    margin-top: 15px;
+    color: #e8b84b;
+    font-weight: bold;
+}
+
+.card-programacao-completo[hidden] {
+    display: none;
+}
